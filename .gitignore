@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+output/
+data/reviews.csv
+data/reviews_scored.csv
+data/access_log.csv

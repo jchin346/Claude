@@ -1,0 +1,43 @@
+period_start,period_end,revenue,revenue_yoy,filed,form,tag
+2016-01-01,2016-03-31,143134000,,2018-03-07,10-K,Revenues
+2016-04-01,2016-06-30,154918000,,2018-03-07,10-K,Revenues
+2016-07-01,2016-09-30,188390000,,2017-11-01,10-Q,Revenues
+2016-10-01,2016-12-31,258915000,,2018-03-07,10-K,Revenues
+2017-01-01,2017-03-31,140282000,-0.0199,2018-03-07,10-K,Revenues
+2017-04-01,2017-06-30,152976000,-0.0125,2018-03-07,10-K,Revenues
+2017-07-01,2017-09-30,181713000,-0.0354,2018-10-30,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2017-10-01,2017-12-31,265778000,0.0265,2018-03-07,10-K,Revenues
+2018-01-01,2018-03-31,146633000,0.0453,2018-05-02,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-04-01,2018-06-30,157941000,0.0325,2018-08-01,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-07-01,2018-09-30,196901000,0.0836,2018-10-30,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-10-01,2018-12-31,198166000,-0.2544,2020-07-24,10-K/A,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-01-01,2019-03-31,145377000,-0.0086,2019-04-25,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-04-01,2019-06-30,148427000,-0.0602,2019-07-31,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-07-01,2019-09-30,169778000,-0.1377,2019-11-07,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-10-01,2019-12-31,204570000,0.0323,2020-07-24,10-K/A,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-01-01,2020-03-31,120846000,-0.1687,2020-07-24,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-04-01,2020-06-30,138297000,-0.0682,2020-08-05,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-07-01,2020-09-30,110549000,-0.3489,2020-11-09,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-10-01,2020-12-31,234021000,0.144,2021-03-22,10-K,Revenues
+2021-01-01,2021-03-31,149249000,0.235,2021-05-05,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-04-01,2021-06-30,154655000,0.1183,2021-08-04,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-07-01,2021-09-30,156740000,0.4178,2021-11-03,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-09-30,2021-12-31,197750000,-0.155,2022-03-09,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2022-01-01,2022-03-31,146351000,-0.0194,2022-05-04,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-04-01,2022-06-30,147527000,-0.0461,2022-08-03,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-07-01,2022-09-30,150823000,-0.0378,2022-11-02,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-09-30,2022-12-31,196248000,-0.0076,2023-03-09,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2023-01-01,2023-03-31,128252000,-0.1237,2023-05-03,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-04-01,2023-06-30,137109000,-0.0706,2023-08-02,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-07-01,2023-09-30,153614000,0.0185,2023-11-01,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-09-30,2023-12-31,206650000,0.053,2024-03-06,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2024-01-01,2024-03-31,128277000,0.0002,2024-05-07,10-Q,Revenues
+2024-04-01,2024-06-30,156240000,0.1395,2024-07-31,10-Q,Revenues
+2024-07-01,2024-09-30,156667000,0.0199,2024-10-30,10-Q,Revenues
+2024-09-30,2024-12-31,213509000,0.0332,2025-02-26,10-K (derived Q4),Revenues
+2025-01-01,2025-03-31,133372000,0.0397,2026-02-25,10-Q/A,Revenues
+2025-04-01,2025-06-30,127770000,-0.1822,2025-07-30,10-Q,Revenues
+2025-07-01,2025-09-30,132779000,-0.1525,2025-11-05,10-Q,Revenues
+2025-09-30,2025-12-31,212931000,-0.0027,2026-02-25,10-K (derived Q4),Revenues
+2026-01-01,2026-03-31,121963000,-0.0855,2026-05-06,10-Q,Revenues
+2026-04-01,2026-06-30,142632000,0.1163,2026-08-05,10-Q,Revenues

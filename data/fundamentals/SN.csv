@@ -1,0 +1,5 @@
+period_start,period_end,revenue,revenue_yoy,filed,form,tag
+2025-01-01,2025-03-31,1222638000,,2026-05-06,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2025-04-01,2025-06-30,1444876000,,2026-08-05,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2026-01-01,2026-03-31,1412806000,0.1555,2026-05-06,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2026-04-01,2026-06-30,1765476000,0.2219,2026-08-05,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax

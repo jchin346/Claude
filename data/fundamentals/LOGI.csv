@@ -1,0 +1,71 @@
+period_start,period_end,revenue,revenue_yoy,filed,form,tag
+2009-04-01,2009-06-30,326110000,,2010-08-25,10-Q/A,SalesRevenueNet
+2009-07-01,2009-09-30,498093000,,2010-11-08,10-Q,SalesRevenueNet
+2009-10-01,2009-12-31,617101000,,2011-02-07,10-Q,SalesRevenueNet
+2009-12-31,2010-03-31,525444000,,2011-05-27,10-K (derived Q4),SalesRevenueNet
+2010-04-01,2010-06-30,479330000,0.4698,2010-08-25,10-Q/A,SalesRevenueNet
+2010-07-01,2010-09-30,581884000,0.1682,2010-11-08,10-Q,SalesRevenueNet
+2010-10-01,2010-12-31,754054000,0.2219,2011-02-07,10-Q,SalesRevenueNet
+2010-12-31,2011-03-31,547618000,0.0422,2011-05-27,10-K (derived Q4),SalesRevenueNet
+2011-04-01,2011-06-30,480441000,0.0023,2011-09-06,10-Q/A,SalesRevenueNet
+2011-07-01,2011-09-30,589204000,0.0126,2011-11-07,10-Q,SalesRevenueNet
+2011-10-01,2011-12-31,714596000,-0.0523,2012-02-06,10-Q,SalesRevenueNet
+2011-12-31,2012-03-31,531962000,-0.0286,2012-05-30,10-K (derived Q4),SalesRevenueNet
+2012-04-01,2012-06-30,468604000,-0.0246,2012-08-06,10-Q,SalesRevenueNet
+2012-07-01,2012-09-30,547693000,-0.0705,2012-11-06,10-Q,SalesRevenueNet
+2012-10-01,2012-12-31,614500000,-0.1401,2013-02-05,10-Q,SalesRevenueNet
+2012-12-31,2013-03-31,469086000,-0.1182,2013-05-30,10-K (derived Q4),SalesRevenueNet
+2013-04-01,2013-06-30,477924000,0.0199,2013-08-07,10-Q,SalesRevenueNet
+2013-07-01,2013-09-30,531972000,-0.0287,2013-11-05,10-Q,SalesRevenueNet
+2013-10-01,2013-12-31,627890000,0.0218,2014-01-30,10-Q,SalesRevenueNet
+2013-12-31,2014-03-31,490927000,0.0466,2014-11-13,10-K (derived Q4),SalesRevenueNet
+2014-04-01,2014-06-30,482203000,0.009,2014-11-14,10-Q,SalesRevenueNet
+2014-07-01,2014-09-30,530311000,-0.0031,2014-11-26,10-Q,SalesRevenueNet
+2014-10-01,2014-12-31,634204000,0.0101,2015-01-27,10-Q,SalesRevenueNet
+2014-12-31,2015-03-31,467229000,-0.0483,2015-06-05,10-K (derived Q4),SalesRevenueNet
+2015-04-01,2015-06-30,470320000,-0.0246,2015-07-24,10-Q,SalesRevenueNet
+2015-07-01,2015-09-30,539862000,0.018,2015-10-23,10-Q,SalesRevenueNet
+2015-10-01,2015-12-31,621079000,-0.0207,2016-01-22,10-Q,SalesRevenueNet
+2015-12-31,2016-03-31,386839000,-0.1721,2016-05-23,10-K (derived Q4),SalesRevenueNet
+2016-04-01,2016-06-30,479864000,0.0203,2016-07-29,10-Q,SalesRevenueNet
+2016-07-01,2016-09-30,564304000,0.0453,2016-10-27,10-Q,SalesRevenueNet
+2016-10-01,2016-12-31,666707000,0.0735,2017-02-06,10-Q,SalesRevenueNet
+2016-12-31,2017-03-31,510552000,0.3198,2019-05-17,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2017-04-01,2017-06-30,529946000,0.1044,2018-08-02,10-Q,Revenues
+2017-07-01,2017-09-30,632470000,0.1208,2018-10-25,10-Q,Revenues
+2017-10-01,2017-12-31,812021000,0.218,2019-01-24,10-Q,Revenues
+2017-12-31,2018-03-31,592426000,0.1604,2019-05-17,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2018-04-01,2018-06-30,608480000,0.1482,2019-07-25,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-07-01,2018-09-30,691146000,0.0928,2019-10-24,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-10-01,2018-12-31,864388000,0.0645,2020-01-23,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2018-12-31,2019-03-31,624308000,0.0538,2019-05-17,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2019-04-01,2019-06-30,644225000,0.0587,2019-07-25,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-07-01,2019-09-30,719691000,0.0413,2019-10-24,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-10-01,2019-12-31,902687000,0.0443,2020-01-23,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2019-12-31,2020-03-31,709248000,0.1361,2020-05-27,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2020-04-01,2020-06-30,791894000,0.2292,2020-07-23,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-07-01,2020-09-30,1257158000,0.7468,2020-10-22,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-10-01,2020-12-31,1667302000,0.847,2021-01-21,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2020-12-31,2021-03-31,1535925000,1.1656,2021-05-12,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2021-04-01,2021-06-30,1312058000,0.6569,2021-07-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-07-01,2021-09-30,1306267000,0.0391,2021-10-28,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-10-01,2021-12-31,1632782000,-0.0207,2022-01-27,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2021-12-31,2022-03-31,1229994000,-0.1992,2022-05-18,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2022-04-01,2022-06-30,1159865000,-0.116,2022-07-28,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-07-01,2022-09-30,1148951000,-0.1204,2022-10-27,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-10-01,2022-12-31,1269925000,-0.2222,2023-01-26,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2022-12-31,2023-03-31,960077000,-0.2194,2023-05-17,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2023-04-01,2023-06-30,974499000,-0.1598,2023-07-27,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-07-01,2023-09-30,1057008000,-0.08,2023-10-26,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-10-01,2023-12-31,1255473000,-0.0114,2024-01-25,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2023-12-31,2024-03-31,1011487000,0.0535,2024-05-16,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2024-04-01,2024-06-30,1088217000,0.1167,2024-07-25,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2024-07-01,2024-09-30,1116034000,0.0558,2024-10-24,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2024-10-01,2024-12-31,1340294000,0.0676,2025-01-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2024-12-31,2025-03-31,1010355000,-0.0011,2025-05-23,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2025-04-01,2025-06-30,1147703000,0.0547,2025-07-30,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2025-07-01,2025-09-30,1186056000,0.0627,2025-10-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2025-10-01,2025-12-31,1421479000,0.0606,2026-01-28,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2025-12-31,2026-03-31,1085523000,0.0744,2026-05-21,10-K (derived Q4),RevenueFromContractWithCustomerExcludingAssessedTax
+2026-04-01,2026-06-30,1227234000,0.0693,2026-07-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+2026-07-01,2026-09-30,1218838000,0.0276,2026-10-28,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
